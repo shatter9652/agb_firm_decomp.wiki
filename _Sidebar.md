@@ -1,0 +1,33 @@
+* [Home](Home)
+* Firmware
+  * [Overview](Overview)
+  * [Firmware container](Firmware-Container)
+  * [Modules](Modules)
+    * [Process9](Process9)
+    * [AgbBg](AgbBg)
+    * [Boot chain](Modules#boot-chain)
+  * [AGB memory windows](Memory-Windows)
+* Features
+  * [Link cable](Link-Cable)
+  * [Wireless adapter](Wireless-Adapter)
+  * [RetroAchievements](RetroAchievements)
+  * [Link probe](Link-Probe)
+* [Hardware limitations](Hardware-Limitations)
+* Pipeline
+  * [Decompilation pipeline](Decompilation-Pipeline)
+  * [Naming and symbols](Naming-and-Symbols)
+  * [Tools](Tools)
+* Reference
+  * [Generated index](reference/index.md)
+  * [Memory map](reference/memory-map.md)
+  * [Supervisor calls](reference/svc.md)
+  * [Process9 functions](functions/Process9/index.md)
+  * [AgbBg functions](functions/AgbBg/index.md)
+  * [arm11 boot functions](functions/agb_arm11_boot/index.md)
+  * [arm11 entry functions](functions/agb_arm11_entry/index.md)
+  * [arm9 stub functions](functions/agb_arm9_stub/index.md)
+* Meta
+  * [Open questions](Open-Questions)
+  * [Glossary](Glossary)
+  * [Credits](Credits)
+  * [Wiki mechanics](README)
